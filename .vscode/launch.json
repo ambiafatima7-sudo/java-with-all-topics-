@@ -1,0 +1,115 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "studentoops",
+      "request": "launch",
+      "mainClass": "string.oops.studentoops",
+      "projectName": "lecturs.java_d40eecbd"
+    },
+    {
+      "type": "java",
+      "name": "basicsoops",
+      "request": "launch",
+      "mainClass": "string.oops.basicsoops",
+      "projectName": "lecturs.java_d40eecbd"
+    },
+    {
+      "type": "java",
+      "name": "claass",
+      "request": "launch",
+      "mainClass": "string.oops.claass",
+      "projectName": "lecturs.java_d40eecbd"
+    },
+    {
+      "type": "java",
+      "name": "leetcode",
+      "request": "launch",
+      "mainClass": "string.leetcode",
+      "projectName": "lecturs.java_d40eecbd"
+    },
+    {
+      "type": "java",
+      "name": "reversestr",
+      "request": "launch",
+      "mainClass": "string.reversestr",
+      "projectName": "lecturs.java_d40eecbd"
+    },
+    {
+      "type": "java",
+      "name": "pallindromestring",
+      "request": "launch",
+      "mainClass": "string.pallindromestring",
+      "projectName": "lecturs.java_d40eecbd"
+    },
+    {
+      "type": "java",
+      "name": "toggle",
+      "request": "launch",
+      "mainClass": "string.toggle",
+      "projectName": "lecturs.java_d40eecbd"
+    },
+    {
+      "type": "java",
+      "name": "builder",
+      "request": "launch",
+      "mainClass": "string.builder",
+      "projectName": "lecturs.java_d40eecbd"
+    },
+    {
+      "type": "java",
+      "name": "performance",
+      "request": "launch",
+      "mainClass": "string.performance",
+      "projectName": "lecturs.java_d40eecbd"
+    },
+    {
+      "type": "java",
+      "name": "internewstr",
+      "request": "launch",
+      "mainClass": "string.internewstr",
+      "projectName": "lecturs.java_d40eecbd"
+    },
+    {
+      "type": "java",
+      "name": "substr",
+      "request": "launch",
+      "mainClass": "string.substr",
+      "projectName": "lecturs.java_d40eecbd"
+    },
+    {
+      "type": "java",
+      "name": "string1",
+      "request": "launch",
+      "mainClass": "string.string1",
+      "projectName": "lecturs.java_d40eecbd"
+    },
+    {
+      "type": "java",
+      "name": "stringbasic",
+      "request": "launch",
+      "mainClass": "string.stringbasic",
+      "projectName": "lecturs.java_d40eecbd"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/Fatima/OneDrive/Documents/Desktop/layout css/lecturs.java",
+      "program": "c:/Users/Fatima/OneDrive/Documents/Desktop/layout css/lecturs.java/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
